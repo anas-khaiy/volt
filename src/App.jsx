@@ -12,6 +12,7 @@ import Contact from "./pages/Contact";
 import DetailsBlog from "./pages/DetailsBlog";
 import AdminLogin from "./pages/AdminLogin";
 import AdminDashboard from "./pages/AdminDashboard";
+import PrivacyPolicy from "./pages/PrivacyPolicy";
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -194,6 +195,7 @@ export default function App() {
           <Route path="/contact" element={<Contact />} />
           <Route path="/blog/:slug" element={<DetailsBlog />} />
           <Route path="/blog-details" element={<DetailsBlog />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
         </Route>
         <Route path="/admin" element={<AdminLogin />} />
         <Route path="/admin/dashboard" element={<AdminDashboard />} />
