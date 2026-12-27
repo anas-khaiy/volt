@@ -1,0 +1,12 @@
+{
+  "contact_email": "contact@volt-construction.com",
+  "version": "1.0",
+  "sellers": [
+    {
+      "seller_id": "pub-3365503128547124",
+      "seller_type": "PUBLISHER",
+      "name": "Anasky",
+      "domain": "volt-construction.com"
+    }
+  ]
+}
